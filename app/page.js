@@ -56,11 +56,11 @@ const CLIENT_CONFIG = {
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Hair+Point+Kolar+Road+Bhopal&destination_place_id=ChIJ-103gWtFfDkRKj8VUTnyskg",
   // 8 Quick Actions (Kisi bhi link ko khali "" rakhne par uska button apne aap hide ho jayega)
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/hairpoint_wigstore?evlk=NDBrZDhjcmE4aTY3",
+  facebookUrl: "https://www.facebook.com/share/1ADseZL2Rk/",
   websiteUrl: "",
   googlePageUrl:
-    "https://www.google.com/maps/place/?q=place_id:ChIJ-103gWtFfDkRKj8VUTnyskg",
+    "",
   agencyName: "VR Max AI",
   agencyWhatsapp: "918700660097",
   agencyPhoneDisplay: "+91 87006 60097",
